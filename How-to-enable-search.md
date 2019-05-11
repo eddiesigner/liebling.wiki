@@ -1,6 +1,6 @@
 To enable the search you have to do the following:
 
-1. In the Ghost control panel go to **Integrations** and click on the **Add custom integration** button. You can name it as you like but I recommend you call it _Search_.
+1. In the Ghost control panel go to **Integrations** and click on the **Add custom integration** button. You can name it as you like but I recommend you name it _Search_.
 
 2. Then 2 keys will be generated but you only need to copy the **Content API Key**.
 
