@@ -6,6 +6,8 @@ To enable the Authors page you have to do the following:
 
 3. You can also set a featured image and an excerpt.
 
+4. Publish the page.
+
 _Note:_ It is not necessary to write content in the body of the page as the content is generated automatically.
 
 ![Authors page](https://res.cloudinary.com/edev/image/upload/v1557584895/liebling/Screenshot_2019-05-11_Authors_-_Liebling_Theme.png)
