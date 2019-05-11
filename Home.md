@@ -6,4 +6,6 @@ Welcome to the liebling wiki!
 
 * [How to enable search](https://github.com/eddiesigner/liebling/wiki/How-to-enable-search)
 
+* [Add comments to your blog](https://github.com/eddiesigner/liebling/wiki/Add-comments-to-your-blog)
+
 * [How to enable the Authors page](https://github.com/eddiesigner/liebling/wiki/How-to-enable-the-Authors-page)
