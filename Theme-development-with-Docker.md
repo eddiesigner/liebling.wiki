@@ -12,7 +12,7 @@ The following steps will guide you so that you can have a development environmen
 
 3. Clone or download this repository.
 
-4. Open a Terminal and go to the `src` directory.
+4. Open a terminal and go to the `src` directory.
 
 5. Run `npm install`.
 
