@@ -9,3 +9,5 @@ Welcome to the liebling wiki!
 * [Add comments to your blog](https://github.com/eddiesigner/liebling/wiki/Add-comments-to-your-blog)
 
 * [How to enable the Authors page](https://github.com/eddiesigner/liebling/wiki/How-to-enable-the-Authors-page)
+
+* [Theme development with Docker](https://github.com/eddiesigner/liebling/wiki/Theme-development-with-Docker)
