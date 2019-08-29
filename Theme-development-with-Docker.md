@@ -16,9 +16,11 @@ The following steps will guide you so that you can have a development environmen
 
 5. Run `npm install`.
 
-6. Start Docker.
+6. Run `npm run get-database` to get the Ghost database dump.
 
-7. Run `npm run docker-watch`.
+7. Start Docker.
+
+8. Run `npm run docker-watch`.
 
 Now you have an instant development setup and when you make changes you will see them right into the browser (hot-reloading).
 
