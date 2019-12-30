@@ -40,4 +40,4 @@ You can replace that theme for another you might like. Also you can add the foll
 <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.17.1/components/prism-javascript.min.js"></script>
 ```
 
-Of course you can add more languages if needed or remove the ones you don't need.
+Of course you can add [more languages](https://cdnjs.com/libraries/prism) if needed or remove the ones you don't need.
