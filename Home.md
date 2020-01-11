@@ -15,3 +15,5 @@ Welcome to the liebling wiki!
 * [How to disable the fade animation](https://github.com/eddiesigner/liebling/wiki/How-to-disable-the-fade-animation)
 
 * [Theme development with Docker](https://github.com/eddiesigner/liebling/wiki/Theme-development-with-Docker)
+
+* [Github Action Deployment](https://github.com/eddiesigner/liebling/wiki/Github-Action-Deployment)
