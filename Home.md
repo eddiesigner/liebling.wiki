@@ -16,6 +16,6 @@ Welcome to the liebling wiki!
 
 * [Theme development with Docker](https://github.com/eddiesigner/liebling/wiki/Theme-development-with-Docker)
 
-* [Pull Request Guidelines](https://github.com/zendesk/zendesk_app_migrator/wiki/Pull-Request-Guidelines)
+* [Pull Request Guidelines](https://github.com/eddiesigner/liebling/wiki/Pull-Request-Guidelines)
 
 * [Github Action Deployment](https://github.com/eddiesigner/liebling/wiki/Github-Action-Deployment)
