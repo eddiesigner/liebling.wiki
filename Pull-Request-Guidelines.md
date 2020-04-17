@@ -16,5 +16,5 @@ Keeping the history clean means making one commit per feature. It also means squ
 
 ### Be descriptive
 
-Write a convincing description of your PR and why we should land it.
+Write a convincing description of your PR and why it should be merged.
 
