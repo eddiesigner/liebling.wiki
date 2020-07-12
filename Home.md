@@ -10,6 +10,8 @@ Welcome to the liebling wiki!
 
 * [How to enable the Authors page](https://github.com/eddiesigner/liebling/wiki/How-to-enable-the-Authors-page)
 
+* [How to enable Taglist page](https://github.com/eddiesigner/liebling/wiki/How-to-enable-Taglist-page)
+
 * [Add syntax highlighting with Prism](https://github.com/eddiesigner/liebling/wiki/Add-syntax-highlighting-with-Prism)
 
 * [How to disable the fade animation](https://github.com/eddiesigner/liebling/wiki/How-to-disable-the-fade-animation)
