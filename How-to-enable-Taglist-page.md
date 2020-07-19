@@ -10,7 +10,7 @@ To enable the Taglist page you have to do the following:
 
 _Note:_ It is not necessary to write content in the body of the page as the content is generated automatically.
 
-![](https://res.cloudinary.com/edev/image/upload/v1595174067/weiss-pro/CleanShot_2020-07-19_at_17.54.09.png)
+![](https://res.cloudinary.com/edev/image/upload/v1594563984/liebling/Screenshot_2020-07-12_Tags_-_Liebling_Theme.png)
 
 If you want this page to appear in the main navigation menu, you must add it in the **Design** options.
 
