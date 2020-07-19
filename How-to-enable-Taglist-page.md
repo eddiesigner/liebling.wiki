@@ -13,3 +13,7 @@ _Note:_ It is not necessary to write content in the body of the page as the cont
 ![](https://res.cloudinary.com/edev/image/upload/v1594563984/liebling/Screenshot_2020-07-12_Tags_-_Liebling_Theme.png)
 
 If you want this page to appear in the main navigation menu, you must add it in the **Design** options.
+
+It is worth noting that if you want each tag to display an image you must first upload an image through the Ghost admin. To do so, go to the Tags menu, select a tag and then upload an image in the corresponding box:
+
+![](https://res.cloudinary.com/edev/image/upload/v1595173351/liebling/CleanShot_2020-07-19_at_17.41.44.png)
