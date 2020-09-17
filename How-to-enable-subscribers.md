@@ -1,25 +1,27 @@
-## Ghost 3
+To enable the newsletter on your site you must go to the Admin panel, click on the menu _Labs_ and then enable the option _Members_.
 
-To enable subscribers to your blog you have to do the following:
+![enter image description here](https://res.cloudinary.com/edev/image/upload/v1591025605/weiss-pro/Screenshot_2020-06-01_at_17.32.55.png)
 
-In the Ghost control panel go to **Labs** and enable the option **Members**.
+The other options are irrelevant for the newsletter so don't worry about them.
 
-_Please note that you do not need to connect a Stripe account for it to work._
+Then you have to create the following page in the Admin Panel:
 
-After that you have to create the following page in the admin panel:
+* Newsletter
 
-| Title        | Page URL      |
+To create that page click on _Pages_ in the navigation menu and then click on the _New page_ button.
+
+You can assign any title you want to that page and you don't need to add content to it.
+
+Since Ghost generates the slug automatically based on the page title, you must make sure that the value of the _Page URL_ field **matches** the one in the table bellow, otherwise you have to change it manually.
+
+| Page        | Slug   |
+|:------------:|:-------------:|
+| Newsletter | **newsletter** |
+
+If you want to have a link for the **Newsletter** page in the main menu you can add the following link in the _Navigation_ section of the _Design_ page in the Admin Panel:
+
+| Label        | Page URL      |
 |:------------:|:-------------:|
 | Newsletter | https://YOUR_SITE_URL/**newsletter** |
 
-
-***
-
-
-## Ghost 2
-
-To enable subscribers to your blog you have to do the following:
-
-In the Ghost control panel go to **Labs** and enable the option **Subscribers**.
-
-![Subscribers option](https://res.cloudinary.com/edev/image/upload/v1557406239/liebling/Screenshot_2019-05-09_Settings_-_Labs_-_Liebling_Theme.png)
+Replace `YOUR_SITE_URL` with your own site url.
