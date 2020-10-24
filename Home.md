@@ -8,6 +8,8 @@ Welcome to the liebling wiki!
 
 * [Add comments to your blog](https://github.com/eddiesigner/liebling/wiki/Add-comments-to-your-blog)
 
+* [How to use a different character encoding](https://github.com/eddiesigner/liebling/wiki/How-to-use-a-different-character-encoding)
+
 * [How to enable the Authors page](https://github.com/eddiesigner/liebling/wiki/How-to-enable-the-Authors-page)
 
 * [How to enable Taglist page](https://github.com/eddiesigner/liebling/wiki/How-to-enable-Taglist-page)
