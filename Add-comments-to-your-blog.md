@@ -17,19 +17,13 @@ Liebling integrates perfectly with [Disqus](https://disqus.com), all you have to
 ```hbs
 {{!-- If you want to embed comments, this is a good place to do it! --}}
 <section class="m-comments">
-  <div class="m-load-comments">
-    <div class="m-load-comments__line"></div>
-    <button class="m-icon-button filled as-load-comments js-tooltip js-load-comments" data-tippy-content="Load comments">
-      <span class="icon-comments"></span>
-    </button>
-  </div>
   <div class="m-load-comments__iframe l-wrapper in-comments js-comments-iframe">
     <div id="disqus_thread"></div>
     <script>
       var disqus_config = function () {
         this.page.url = "{{url absolute="true"}}";
-        this.page.identifier = "ghost-{{comment_id}}"
-      };
+          this.page.identifier = "ghost-{{comment_id}}"
+        };
       (function () {
         var d = document, s = d.createElement('script');
         s.src = 'https://CHANGETHIS.disqus.com/embed.js';
