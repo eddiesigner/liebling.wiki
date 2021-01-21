@@ -16,6 +16,8 @@ Welcome to the liebling wiki!
 
 * [Add syntax highlighting with Prism](https://github.com/eddiesigner/liebling/wiki/Add-syntax-highlighting-with-Prism)
 
+* [Open external links in a new tab by default](https://github.com/eddiesigner/liebling/wiki/Open-external-links-in-a-new-tab-by-default)
+
 * [How to disable the fade animation](https://github.com/eddiesigner/liebling/wiki/How-to-disable-the-fade-animation)
 
 * [Theme development with Docker](https://github.com/eddiesigner/liebling/wiki/Theme-development-with-Docker)
