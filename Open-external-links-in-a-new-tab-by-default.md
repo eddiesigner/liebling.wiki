@@ -9,6 +9,7 @@ If you want all the external links to open in another tab you have to paste the 
         
     if (!regex.test(anchors[x].href)) {
       anchors[x].setAttribute('target', '_blank');
+      anchors[x].setAttribute('rel', 'noopener');
     }
   }
 </script>
