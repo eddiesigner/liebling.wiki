@@ -7,7 +7,7 @@ If you want all the external links to open in another tab you have to paste the 
   for (x = 0, l = anchors.length; x < l; x++) {
     const regex = new RegExp('/' + window.location.host + '/');
         
-    if (!regex.test(anchors[x].href)) {
+    if (!regex.test(anchors[x].href) && anchors[x].href.indexOf('javascript') == -1) {
       anchors[x].setAttribute('target', '_blank');
       anchors[x].setAttribute('rel', 'noopener');
     }
