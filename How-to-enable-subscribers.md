@@ -2,6 +2,22 @@
 
 In Ghost 4 the Members feature is enabled by default and it can't be disabled (at least for now), that means you don't have to do anything to enable the newsletter form.
 
+If for any reason you wish to remove the newsletter form follow the steps below:
+
+1. Head to the Ghost Admin and click the settings button.
+
+2. Head to the Code injection page
+
+3. Paste the following code in the Site Header block:
+
+```html
+<script>
+  const disableNewsletter = true;
+</script>
+```
+
+4. Save your changes.
+
 ## Ghost 3
 
 To enable the newsletter on your site you must go to the Admin panel, click on the menu _Labs_ and then enable the option _Members_.
