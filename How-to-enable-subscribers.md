@@ -1,14 +1,19 @@
+## Ghost 4
+
+In Ghost 4 the Members feature is enabled by default and it can't be disabled (at least for now), that means you don't have to do anything to enable the newsletter form.
+
+## Ghost 3
+
 To enable the newsletter on your site you must go to the Admin panel, click on the menu _Labs_ and then enable the option _Members_.
 
 ![enter image description here](https://res.cloudinary.com/edev/image/upload/v1591025605/weiss-pro/Screenshot_2020-06-01_at_17.32.55.png)
 
 The other options are irrelevant for the newsletter so don't worry about them.
 
-Then you have to create the following page in the Admin Panel:
 
-* Newsletter
+## Newsletter page
 
-To create that page click on _Pages_ in the navigation menu and then click on the _New page_ button.
+To create the page for the Newsletter please click on _Pages_ in the navigation menu and then click on the _New page_ button.
 
 You can assign any title you want to that page and you don't need to add content to it.
 
