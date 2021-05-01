@@ -3,6 +3,7 @@ The fonts used in this theme support Latin characters by default, this means tha
 However, if the content of your blog is written in languages that are derived from Cyrillic (Russian, Ukrainian, Serbian, etc.) or in Vietnamese, then your blog will have to load a different version of the fonts. Fortunately this theme includes different font files for the following character encodings:
 
 * [Latin (default)](https://en.wikipedia.org/wiki/ISO/IEC_8859-1)
+* [Latin extended](https://en.wikipedia.org/wiki/Latin_Extended-A)
 * [Greek](https://en.wikipedia.org/wiki/ISO/IEC_8859-7)
 * [Cyrillic](https://en.wikipedia.org/wiki/Cyrillic_script)
 * [Vietnamese](https://en.wikipedia.org/wiki/VSCII)
@@ -13,7 +14,7 @@ If you want to change the character encoding so that the text in your content is
 
 2) Open with some text editor the file `default.hbs` that is included in the theme folder.
 
-3) Search and replace all the matches of `latin/` with `greek/` or `cyrillic/` or `vietnamese/`.
+3) Search and replace all the matches of `latin/` with `latin-ext/` or `greek/` or `cyrillic/` or `vietnamese/`.
 
 For example, if you want to use Cyrillic because your content is written in Russian, then the relevant part should look like this:
 
