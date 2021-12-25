@@ -1,4 +1,4 @@
-Welcome to the Liebling wiki!
+Welcome to the Liebling documentation!
 
 ## Help articles
 
