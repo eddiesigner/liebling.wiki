@@ -2,6 +2,8 @@ Welcome to the Liebling documentation!
 
 ## Help articles
 
+* [Custom CTA button in the Home page](https://github.com/eddiesigner/liebling/wiki/Custom-CTA-button-in-the-Home-page)
+
 * [Dark mode logo](https://github.com/eddiesigner/liebling/wiki/Dark-mode-logo)
 
 * [How to enable subscribers](https://github.com/eddiesigner/liebling/wiki/How-to-enable-subscribers)
