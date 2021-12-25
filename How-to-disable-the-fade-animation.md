@@ -1,6 +1,16 @@
-To disable the fade animation that runs everytime you load a page you have to do the following:
+To disable the fade animation that runs every time you load a page you have to do the following:
 
-1. In the Ghost control panel go to the **Code injection** menu and paste the following code into the box corresponding to the **Site Header**:
+**Ghost 4.20.x**
+
+From Ghost 4.20.0 it's now possible to disable the fade animation from the Site-wide site settings as shown in the next screenshot:
+
+![](https://res.cloudinary.com/edev/image/upload/v1640459870/liebling/CleanShot_2021-12-25_at_20.17.06.png)
+
+Don't forget to save your changes.
+
+**Previous versions**
+
+1. In the Ghost Admin go to the **Code injection** menu and paste the following code into the box corresponding to the **Site Header**:
 
 ```js
 <script>
